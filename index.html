@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Click Tec Informática</title>
+<meta name="claude:search" content="Site da Click Tec, assistência técnica de informática em Luís Eduardo Magalhães, Bahia. Lista os serviços (formatação, troca de tela, limpeza, peças, PCs gamers, carcaças de notebook, redes) e leva o cliente direto ao WhatsApp. Visual limpo em vermelho, preto e branco, com o logo da loja, feito para celular. Também chamado de site da loja ou página de contato.">
+<meta name="description" content="Click Tec: assistência técnica em informática, PCs gamers, peças e redes. Atendimento pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: cabeçalho fixo simples, faixa de abertura, grade de serviços, bloco PC gamer, passos, contato. */
+:root{
+  --bg:#f5f5f6; --surface:#ffffff; --ink:#17181b; --muted:#5b5e66;
+  --accent:#d3141b; --accent-ink:#ffffff; --line:#e1e2e5; --wa:#128c4a; --wa-ink:#ffffff;
+  --dark-band:#17181b; --dark-band-ink:#f2f2f3;
+  --f-display:'Chakra Petch',system-ui,sans-serif; --f-body:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e0f11; --surface:#18191c; --ink:#f0f0f2; --muted:#a3a6ae;
+    --accent:#ff4448; --accent-ink:#1a0506; --line:#2a2c31; --wa:#2bb673; --wa-ink:#04140c;
+    --dark-band:#050506; --dark-band-ink:#f0f0f2; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e0f11; --surface:#18191c; --ink:#f0f0f2; --muted:#a3a6ae;
+  --accent:#ff4448; --accent-ink:#1a0506; --line:#2a2c31; --wa:#2bb673; --wa-ink:#04140c;
+  --dark-band:#050506; --dark-band-ink:#f0f0f2; color-scheme:dark;
+}
+.logo-escuro{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo-claro{display:none}:root:not([data-theme="light"]) .logo-escuro{display:block}}
+:root[data-theme="dark"] .logo-claro{display:none}
+:root[data-theme="dark"] .logo-escuro{display:block}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--f-display);line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:1rem;text-decoration:none;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn-wa{background:var(--wa);color:var(--wa-ink)}
+.btn-ghost{border-color:var(--line);background:var(--surface)}
+.btn-remote{background:var(--accent);color:var(--accent-ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--f-display);font-weight:700;font-size:1.3rem}
+.brand img{width:40px;height:auto;flex:none}
+.brand span b{color:var(--accent)}
+.top .btn{min-height:42px;padding:8px 16px;font-size:.95rem}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Click Tec, início">
+      <img src="icone.png" alt="" width="40" height="39">
+      <span>Click <b>tec</b></span>
+    </a>
+    <a class="btn btn-wa" href="https://wa.me/5577999540363?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Click%20Tec." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  </div>
+</header>
+
+<main id="view-home">
+<style>
+.hero{padding:64px 0 48px;color:#fff;background:linear-gradient(90deg,rgba(8,9,12,.9) 0%,rgba(8,9,12,.78) 55%,rgba(8,9,12,.6) 100%),url(fachada.jpg) center/cover no-repeat #0b0c0f}
+.hero h1{color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.45)}
+.hero .eyebrow{color:#ff6a6d}
+.hero .fact,.hero .btn-ghost{color:var(--ink)}
+.hero .wrap{display:grid;gap:28px}
+.hero-logo{width:min(220px,60vw);height:auto;margin-bottom:4px}
+.hero-photo{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.hero-photo figcaption{padding:10px 14px;font-size:.9rem;color:var(--muted)}
+.eyebrow{font-family:var(--f-display);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.85rem;color:var(--accent)}
+.hero h1{font-size:clamp(2rem,6.5vw,3.4rem);max-width:18ch}
+.hero p.lead{font-size:1.15rem;color:#e7e9ee;max-width:52ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:8px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.95rem}
+.fact b{display:block;font-family:var(--f-display);font-size:1.05rem}
+</style>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <p class="eyebrow">Assistência técnica em informática</p>
+    <h1>Seu computador funcionando de novo, sem enrolação.</h1>
+    <p class="lead">Formatação, troca de tela, limpeza, peças e montagem de PCs gamers. Você manda uma mensagem, explica o problema e a gente diz o que precisa ser feito.</p>
+    <div class="cta">
+      <a class="btn btn-wa" href="https://wa.me/5577999540363?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Click%20Tec." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn btn-remote" href="https://download.anydesk.com/AnyDesk.exe" target="_blank" rel="noopener">Solicite suporte remoto</a>
+      <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>Atendimento rápido</b>Resposta direto pelo WhatsApp</div>
+      <div class="fact"><b>Especialista em PC gamer</b>Montagem, upgrade e limpeza</div>
+      <a class="fact" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Walter+Pepino+548+Lu%C3%ADs+Eduardo+Magalh%C3%A3es+BA" target="_blank" rel="noopener" style="text-decoration:none"><b>Luís Eduardo Magalhães</b>Rua Walter Pepino, 548 · Como chegar</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:56px 0}
+.sec h2{font-size:clamp(1.6rem,4.5vw,2.2rem);margin-bottom:8px}
+.sec .sub{color:var(--muted);max-width:56ch;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card .ico{width:44px;height:44px;border-radius:10px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);display:grid;place-items:center}
+.card .ico svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.15rem}
+.card p{color:var(--muted);font-size:.97rem}
+</style>
+<style>
+.card-link{text-decoration:none;color:inherit;transition:transform .15s,border-color .15s}
+.card-link:hover{transform:translateY(-3px);border-color:var(--accent)}
+.card-link .more{margin-top:auto;padding-top:6px;color:var(--accent);font-weight:600;font-size:.95rem}
+.feature{display:block;margin-bottom:16px;border-radius:16px;overflow:hidden;text-decoration:none;background:var(--dark-band);color:var(--dark-band-ink);border:1px solid var(--line)}
+.fs-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.fs-track::-webkit-scrollbar{display:none}
+.fs{flex:0 0 100%;min-width:0;scroll-snap-align:center;display:grid;grid-template-columns:1fr}
+.fs-img{height:260px;background:#0b0c0f;min-width:0}
+.fs-img img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.fs-ph{display:grid;place-items:center;color:#ff6a6d;background:linear-gradient(135deg,#1c1e24,#0b0c0f)}
+.fs-ph svg{width:96px;height:96px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.fs-nav{display:flex;align-items:center;justify-content:space-between;padding:14px 24px 18px;border-top:1px solid rgba(255,255,255,.1)}
+.fc-dots{display:flex;gap:8px}
+.fc-dots button{width:12px;height:12px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.4);cursor:pointer}
+.fc-dots button[aria-current="true"]{background:#fff}
+.fs-btns{display:flex;gap:10px}
+.fs-btns button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:1.4rem;cursor:pointer}
+.fs-btns button:hover{background:rgba(255,255,255,.3)}
+.fs-btns button:focus-visible,.fc-dots button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.feature-text{padding:24px;display:grid;gap:10px;align-content:center}
+.feature-text .eyebrow{color:#ff6a6d}
+.feature-text h3{font-size:clamp(1.6rem,4vw,2.2rem)}
+.feature-text p{opacity:.85}
+.feature-text .btn{justify-self:start;margin-top:6px}
+.feature .btn:hover{transform:translateY(-2px)}
+@media (min-width:800px){.fs{grid-template-columns:2fr 3fr}.fs-img{height:auto;min-height:400px}}
+</style>
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <h2>O que a Click Tec faz</h2>
+    <p class="sub">Do conserto do dia a dia até a rede da sua casa ou empresa.</p>
+    <div class="feature" role="region" aria-roledescription="carrossel" aria-label="Destaques da Click Tec">
+      <div class="fs-track" id="fc-track" tabindex="0">
+        <article class="fs">
+          <div class="fs-img"><img src="pc-gamer-loja.jpg" alt="PC gamer laranja e preto montado na Click Tec" width="960" height="1280"></div>
+          <div class="feature-text">
+            <p class="eyebrow">Especialidade da casa</p>
+            <h3>PCs gamers</h3>
+            <p>Especialista em montagem e reparos em PC gamers. Veja fotos e o que a gente faz.</p>
+            <a class="btn btn-remote" href="#gamers">Ver PCs gamers</a>
+          </div>
+        </article>
+        <article class="fs">
+          <div class="fs-img"><img src="svc-carcaca-1.jpg" alt="Notebook com a tampa solta e a dobradiça à mostra durante o reparo" width="1400" height="788" loading="lazy"></div>
+          <div class="feature-text">
+            <p class="eyebrow">Serviço</p>
+            <h3>Reparo em carcaças de notebooks</h3>
+            <p>Carcaça trincada, quebrada ou com dobradiça solta? Deixamos o notebook firme de novo.</p>
+            <a class="btn btn-remote" href="#reparo-de-carcacas">Ver carcaças</a>
+          </div>
+        </article>
+        <article class="fs">
+          <div class="fs-img"><img src="svc-limpeza-2.jpg" alt="Notebook limpo com o papel de parede da Click Tec na tela" width="900" height="1600" loading="lazy"></div>
+          <div class="feature-text">
+            <p class="eyebrow">Serviço</p>
+            <h3>Limpeza física detalhada</h3>
+            <p>Poeira e pasta térmica trocada para esfriar o equipamento e evitar travamentos.</p>
+            <a class="btn btn-remote" href="#limpeza">Ver limpeza</a>
+          </div>
+        </article>
+        <article class="fs">
+          <div class="fs-img"><img src="svc-formatacao.jpg" alt="Notebook com a instalação de programas em andamento na bancada da Click Tec" width="1400" height="1050" loading="lazy"></div>
+          <div class="feature-text">
+            <p class="eyebrow">Serviço</p>
+            <h3>Formatação</h3>
+            <p>Sistema novo, programas essenciais e o computador rápido como no primeiro dia.</p>
+            <a class="btn btn-remote" href="#formatacao">Ver formatação</a>
+          </div>
+        </article>
+        <article class="fs">
+          <div class="fs-img"><img src="svc-pecas.jpg" alt="Notebooks expostos na prateleira da loja Click Tec" width="1400" height="1050" loading="lazy"></div>
+          <div class="feature-text">
+            <p class="eyebrow">Loja</p>
+            <h3>Venda de peças</h3>
+            <p>Memória, SSD, fonte, placas e outros componentes para upgrade ou conserto.</p>
+            <a class="btn btn-remote" href="#pecas">Ver catálogo</a>
+          </div>
+        </article>
+        <article class="fs">
+          <div class="fs-img"><img src="svc-troca-de-tela.jpg" alt="Técnico trocando a tela de um notebook" width="1400" height="933" loading="lazy"></div>
+          <div class="feature-text">
+            <p class="eyebrow">Serviço</p>
+            <h3>Troca de tela</h3>
+            <p>Notebook com tela quebrada ou manchada volta a funcionar com tela nova.</p>
+            <a class="btn btn-remote" href="#troca-de-tela">Ver troca de tela</a>
+          </div>
+        </article>
+        <article class="fs">
+          <div class="fs-img"><img src="svc-redes-2.jpg" alt="Rack de parede com os equipamentos e cabos organizados" width="1080" height="1000" loading="lazy"></div>
+          <div class="feature-text">
+            <p class="eyebrow">Serviço</p>
+            <h3>Redes</h3>
+            <p>Configuração de roteadores MikroTik e de redes para casa e empresa.</p>
+            <a class="btn btn-remote" href="#redes">Ver redes</a>
+          </div>
+        </article>
+      </div>
+      <div class="fs-nav">
+        <div class="fc-dots" id="fc-dots"></div>
+        <div class="fs-btns"><button type="button" id="fc-prev" aria-label="Anterior">‹</button><button type="button" id="fc-next" aria-label="Próximo">›</button></div>
+      </div>
+    </div>
+    <div class="grid">
+      <a class="card card-link" href="#formatacao"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Formatação</h3><p>Sistema novo, programas essenciais e o computador rápido como no primeiro dia.</p><span class="more">Ver mais →</span></a>
+      <a class="card card-link" href="#troca-de-tela"><div class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="13" rx="2"/><path d="M6 9l4 4M14 8l4 5"/></svg></div><h3>Troca de tela</h3><p>Notebook com tela quebrada ou manchada volta a funcionar com tela nova.</p><span class="more">Ver mais →</span></a>
+      <a class="card card-link" href="#reparo-de-carcacas"><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20M10 11l2 2 3-4"/></svg></div><h3>Reparo em carcaças de notebooks</h3><p>Carcaça trincada, quebrada ou com dobradiça solta? Deixamos o notebook firme de novo.</p><span class="more">Ver mais →</span></a>
+      <a class="card card-link" href="#limpeza"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Limpeza física detalhada</h3><p>Poeira e pasta térmica trocada para esfriar o equipamento e evitar travamentos.</p><span class="more">Ver mais →</span></a>
+      <a class="card card-link" href="#pecas"><div class="ico"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div><h3>Venda de peças</h3><p>Memória, SSD, fonte, placas e outros componentes para upgrade ou conserto.</p><span class="more">Ver catálogo →</span></a>
+      <a class="card card-link" href="#redes"><div class="ico"><svg viewBox="0 0 24 24"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg></div><h3>Redes</h3><p>Configuração de roteadores MikroTik e de redes para casa e empresa.</p><span class="more">Ver mais →</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.band{background:var(--dark-band);color:var(--dark-band-ink);padding:56px 0}
+.band .wrap{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:center}
+.band-text{display:grid;gap:20px}
+.band-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.band-photos figure{margin:0}
+.band-photos img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;border:1px solid rgba(255,255,255,.12)}
+.band h2{font-size:clamp(1.6rem,4.5vw,2.2rem)}
+.band p{opacity:.85}
+.band ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.band li{padding-left:28px;position:relative}
+.band li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:14px;border-radius:4px;background:#ff4448}
+.band .btn{justify-self:start}
+.band-text .btn+.btn{margin-top:-8px}
+</style>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-family:var(--f-display);font-weight:700;margin-bottom:12px}
+.step h3{font-size:1.1rem;margin-bottom:4px}
+.step p{color:var(--muted);font-size:.97rem}
+</style>
+<section class="sec" id="como">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <p class="sub">Três passos, tudo combinado antes de começar.</p>
+    <div class="steps">
+      <div class="step"><h3>Você chama no WhatsApp</h3><p>Conta o que está acontecendo com o equipamento. Se puder, mande uma foto.</p></div>
+      <div class="step"><h3>A gente avalia</h3><p>Você recebe o diagnóstico e o valor antes de qualquer serviço começar.</p></div>
+      <div class="step"><h3>Você retira pronto</h3><p>Equipamento testado e entregue funcionando, com explicação do que foi feito.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.contact .wrap{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start}
+.contact dl{margin:0;display:grid;gap:14px}
+.contact dt{font-family:var(--f-display);font-weight:600;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.contact dd{margin:2px 0 0;font-size:1.05rem}
+.contact .box{display:grid;gap:14px}
+</style>
+<section class="sec contact" id="contato">
+  <div class="wrap">
+    <div class="box">
+      <h2>Fale com a Click Tec</h2>
+      <p class="sub" style="margin:0">O jeito mais rápido é o WhatsApp. Pode chamar a qualquer momento que respondemos assim que possível.</p>
+      <a class="btn btn-wa" href="https://wa.me/5577999540363?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Click%20Tec." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn btn-remote" href="https://download.anydesk.com/AnyDesk.exe" target="_blank" rel="noopener">Solicite suporte remoto</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Walter+Pepino+548+Lu%C3%ADs+Eduardo+Magalh%C3%A3es+BA" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+    <dl>
+      <div><dt>Suporte remoto</dt><dd>Clique em "Solicite suporte remoto", baixe e abra o AnyDesk e envie o seu código pelo WhatsApp.</dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5577999540363" target="_blank" rel="noopener">(77) 99954-0363</a><br><a href="https://wa.me/5577998580258" target="_blank" rel="noopener">(77) 99858-0258</a></dd></div>
+      <div><dt>Endereço</dt><dd>Rua Walter Pepino, 548<br>Luís Eduardo Magalhães, BA</dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/clicktec_lem/" target="_blank" rel="noopener">@clicktec_lem</a></dd></div>
+      <div><dt>E-mail</dt><dd>silvio.101@hotmail.com</dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+<style>
+.svc-hero{background:var(--dark-band);color:var(--dark-band-ink);padding:48px 0 40px}
+.svc-hero .wrap{display:grid;gap:14px}
+.svc-hero h1{font-size:clamp(1.9rem,6vw,3rem);max-width:22ch;color:#fff}
+.svc-hero .ico-big{width:64px;height:64px;border-radius:16px;background:rgba(255,255,255,.1);display:grid;place-items:center;color:#ff6a6d}
+.svc-hero .ico-big svg{width:34px;height:34px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc-hero .eyebrow{color:#ff6a6d}
+.svc-hero .lead{color:#e7e9ee;font-size:1.1rem;max-width:56ch}
+.svc-banner{margin:0;background:#0b0c0f}
+.svc-banner img{display:block;width:100%;height:clamp(240px,50vw,600px);object-fit:cover;object-position:center 45%}
+.svc-back{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600;color:inherit;opacity:.85;width:fit-content}
+.svc-back:hover{opacity:1;text-decoration:underline}
+.carousel{position:relative;background:#0b0c0f}
+.car-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.car-track::-webkit-scrollbar{display:none}
+.car-slide{position:relative;flex:0 0 100%;min-width:0;scroll-snap-align:center;height:clamp(300px,58vw,500px);overflow:hidden}
+.car-slide .bg{position:absolute;inset:-20px;background-size:cover;background-position:center;filter:blur(24px) brightness(.55)}
+.car-slide img{position:relative;display:block;margin:0 auto;height:100%;width:auto;max-width:100%;object-fit:contain}
+.car-stage{position:relative}
+.car-cap{padding:16px 20px 20px;background:#0b0c0f;color:#fff;border-top:1px solid rgba(255,255,255,.12)}
+.car-cap .wrap{display:grid;gap:4px}
+.car-cap b{font-family:var(--f-display);font-size:clamp(1.15rem,3.6vw,1.6rem);max-width:34ch}
+.car-cap span{opacity:.8;font-size:.95rem}
+[id]{scroll-margin-top:76px}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:1.4rem;cursor:pointer;display:grid;place-items:center}
+.car-btn:hover{background:rgba(0,0,0,.8)}
+.car-btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.car-prev{left:12px}.car-next{right:12px}
+.car-dots{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:8px}
+.car-dots button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,.45);padding:0;cursor:pointer}
+.car-dots button[aria-current="true"]{background:#fff}
+.svc-body .wrap{display:grid;gap:24px;max-width:760px}
+.scards{display:none;min-width:0}
+.scards.on{display:block}
+.scards h2{font-size:1.2rem;margin-bottom:12px}
+.sc-track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px 2px 6px}
+.sc-track::-webkit-scrollbar{display:none}
+.sc-card{flex:0 0 min(78%,270px);scroll-snap-align:start;display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:16px;background:var(--dark-band);color:#fff;border:1px solid rgba(255,255,255,.1)}
+.sc-card .sc-ico{width:48px;height:48px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center;color:#ff6a6d}
+.sc-card .sc-ico svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sc-card h3{font-size:1.1rem;margin:0;color:#fff}
+.sc-card p{margin:0;color:#d5d8df;font-size:.95rem;flex:1}
+.sc-card a{color:#fff;font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.sc-card a:hover{text-decoration:underline}
+.sc-nav{display:flex;gap:10px;margin-top:10px}
+.sc-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.3rem;cursor:pointer}
+.sc-nav button:hover{border-color:var(--accent);color:var(--accent)}
+.sc-nav button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.svc-list{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.svc-list li{padding-left:30px;position:relative}
+.svc-list li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:14px;border-radius:4px;background:var(--accent)}
+.svc-cta{display:flex;flex-wrap:wrap;gap:12px}
+.svc-others h2{font-size:1.2rem;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);text-decoration:none;font-weight:500}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+</style>
+<main id="view-service" hidden>
+  <section class="svc-hero" id="svc-hero">
+    <div class="wrap">
+      <a class="svc-back" href="#servicos">← Voltar aos serviços</a>
+      <div class="ico-big" id="svc-ico" aria-hidden="true"></div>
+      <p class="eyebrow" id="svc-eyebrow"></p>
+      <h1 id="svc-title"></h1>
+      <p class="lead" id="svc-lead"></p>
+    </div>
+  </section>
+  <figure class="svc-banner" id="svc-banner" hidden><img id="svc-banner-img" alt=""></figure>
+  <section class="carousel" id="svc-carousel" aria-roledescription="carrossel" aria-label="Fotos de PCs gamers" hidden>
+    <div class="car-stage">
+      <div class="car-track" id="car-track" tabindex="0"></div>
+      <button class="car-btn car-prev" id="car-prev" type="button" aria-label="Foto anterior">‹</button>
+      <button class="car-btn car-next" id="car-next" type="button" aria-label="Próxima foto">›</button>
+      <div class="car-dots" id="car-dots"></div>
+    </div>
+  </section>
+  <section class="sec svc-body">
+    <div class="wrap">
+      <div class="scards" id="scards" role="region" aria-roledescription="carrossel" aria-label="Serviços para PC gamer">
+        <h2>O que fazemos pelo seu PC gamer</h2>
+        <div class="sc-track" id="sc-track" tabindex="0"></div>
+        <div class="sc-nav"><button type="button" id="sc-prev" aria-label="Serviços anteriores">‹</button><button type="button" id="sc-next" aria-label="Próximos serviços">›</button></div>
+      </div>
+      <ul class="svc-list" id="svc-list"></ul>
+      <div class="svc-cta">
+        <a class="btn btn-wa" id="svc-wa" href="#" target="_blank" rel="noopener">Pedir orçamento pelo WhatsApp</a>
+        <a class="btn btn-ghost" href="#servicos">Ver todos os serviços</a>
+      </div>
+      <div class="svc-others">
+        <h2>Outros serviços</h2>
+        <div class="chips" id="svc-chips"></div>
+      </div>
+    </div>
+  </section>
+<style>
+.cat-head{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;margin-bottom:20px}
+.cat-head h2{margin:0}
+.cat-filters{display:flex;flex-wrap:wrap;gap:8px}
+.cat-filters button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:500;cursor:pointer}
+.cat-filters button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.cat-filters button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.cat-note{background:color-mix(in srgb,var(--accent) 10%,var(--surface));border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:20px;font-size:.95rem}
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.prod{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.prod-img{position:relative;aspect-ratio:4/3;background:color-mix(in srgb,var(--ink) 6%,var(--surface));display:grid;place-items:center;overflow:hidden}
+.prod-img img{width:100%;height:100%;object-fit:cover;display:block}
+.prod-img svg{width:56px;height:56px;stroke:var(--muted);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.prod.off .prod-img img,.prod.off .prod-img svg{filter:grayscale(1);opacity:.55}
+.ribbon{position:absolute;top:22px;left:-46px;width:170px;transform:rotate(-35deg);text-align:center;padding:6px 0;font-family:var(--f-display);font-weight:700;letter-spacing:.1em;font-size:.85rem;color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.ribbon.vendido{background:#c8141b}
+.ribbon.esgotado{background:#4b4f58}
+.tag-ex{position:absolute;top:8px;right:8px;background:var(--ink);color:var(--bg);font-size:.72rem;font-weight:600;padding:3px 8px;border-radius:6px;letter-spacing:.04em}
+.prod-body{padding:14px 16px 16px;display:grid;gap:6px;flex:1;align-content:start}
+.prod-body h3{font-size:1.05rem}
+.prod-body p{color:var(--muted);font-size:.93rem}
+.prod-price{font-family:var(--f-display);font-weight:700;font-size:1.15rem}
+.prod .btn{margin-top:8px;min-height:44px;padding:8px 16px;font-size:.95rem}
+.prod.off .btn{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.cat-empty{padding:24px;border:1px dashed var(--line);border-radius:12px;color:var(--muted)}
+</style>
+<section class="sec" id="catalogo" hidden>
+  <div class="wrap">
+    <div class="cat-head">
+      <h2>Catálogo de peças</h2>
+      <div class="cat-filters" id="cat-filters" role="group" aria-label="Filtrar produtos"></div>
+    </div>
+    <p class="cat-note" id="cat-note">Estes são alguns equipamentos que já vendemos. Chame no WhatsApp para saber o que temos disponível agora.</p>
+    <div class="cat-grid" id="cat-grid"></div>
+  </div>
+</section>
+</main>
+<script>
+(function(){
+  var WA='https://wa.me/5577999540363?text=';
+  var I={
+    gamers:'<svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="11" rx="2"/><path d="M8 21h8M12 17v4M7 11h4M15 11h2"/></svg>',
+    formatacao:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>',
+    tela:'<svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="13" rx="2"/><path d="M6 9l4 4M14 8l4 5"/></svg>',
+    limpeza:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>',
+    pecas:'<svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>',
+    carcaca:'<svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20M10 11l2 2 3-4"/></svg>',
+    redes:'<svg viewBox="0 0 24 24"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg>'
+  };
+  var S={
+    'gamers':{nome:'PCs gamers',eyebrow:'PCs gamers',titulo:'Seu PC gamer nas mãos de quem entende.',lead:'Montagem sob medida, upgrade de peças e manutenção para o computador render o que deveria nos jogos.',icone:I.gamers,
+      itens:['Escolha das peças de acordo com o seu orçamento','Montagem e organização dos cabos','Limpeza detalhada e troca de pasta térmica','Upgrade de memória, SSD e placa de vídeo','Diagnóstico de travamentos, superaquecimento e queda de desempenho','Venda de peças para o seu PC'],
+      msg:'Olá! Quero falar sobre PC gamer.',legenda:'Especialista em montagem e reparos em PC gamers',sub:'Montagem, upgrade e manutenção na Click Tec',
+      fotos:[{src:'pc-gamer-loja.jpg',alt:'PC gamer laranja e preto com ventoinhas RGB, montado na Click Tec'},{src:'pc-gamer-rgb.jpg',alt:'PC gamer com iluminação RGB acesa'}]},
+    'formatacao':{nome:'Formatação',eyebrow:'Serviço',titulo:'Formatação',lead:'Sistema novo, programas essenciais e o computador rápido como no primeiro dia.',icone:I.formatacao,
+      itens:['Instalação do sistema e dos programas que você usa','Combinamos antes o que fazer com os seus arquivos','Computador entregue testado e funcionando'],msg:'Olá! Quero um orçamento de formatação.',banner:{src:'svc-formatacao.jpg',alt:'Notebook com a instalação de programas em andamento na bancada da Click Tec'}},
+    'troca-de-tela':{nome:'Troca de tela',eyebrow:'Serviço',titulo:'Troca de tela',lead:'Notebook com tela quebrada ou manchada volta a funcionar com tela nova.',icone:I.tela,
+      itens:['Avaliação do defeito antes do orçamento','Troca da tela do notebook','Teste completo na entrega'],msg:'Olá! Quero um orçamento de troca de tela.',banner:{src:'svc-troca-de-tela.jpg',alt:'Técnico trocando a tela de um notebook'}},
+    'reparo-de-carcacas':{nome:'Reparo em carcaças de notebooks',eyebrow:'Serviço',titulo:'Reparo em carcaças de notebooks',lead:'Carcaça trincada, quebrada ou com dobradiça solta? Recuperamos o notebook para ele voltar a fechar e a ficar firme.',icone:I.carcaca,
+      itens:['Reparo de trincas e quebras na carcaça','Recuperação de pontos de fixação e dobradiças','Avaliação antes do orçamento'],msg:'Olá! Quero um orçamento de reparo na carcaça do notebook.',legenda:'Reparo em carcaças e dobradiças de notebooks',sub:'Serviço feito na Click Tec',
+      fotos:[{src:'svc-carcaca-1.jpg',alt:'Notebook com a tampa solta e a dobradiça à mostra durante o reparo'},{src:'svc-carcaca-2.jpg',alt:'Tampa de notebook ao lado da dobradiça solta'},{src:'svc-carcaca-3.jpg',alt:'Notebook com a tela aberta e a dobradiça já fixada'},{src:'svc-carcaca-4.jpg',alt:'Notebook Acer com a tampa fechada na bancada da Click Tec'}]},
+    'limpeza':{nome:'Limpeza física detalhada',eyebrow:'Serviço',titulo:'Limpeza física detalhada',lead:'Poeira e pasta térmica trocada para esfriar o equipamento e evitar travamentos.',icone:I.limpeza,
+      itens:['Remoção da poeira de ventoinhas e dissipadores','Troca de pasta térmica','Menos calor e menos travamentos'],msg:'Olá! Quero um orçamento de limpeza.',legenda:'Limpeza física detalhada',sub:'Antes e depois, feito na Click Tec',
+      fotos:[{src:'svc-limpeza-1.jpg',alt:'Notebook Dell sujo de poeira e marcas na tela e no teclado, antes da limpeza'},{src:'svc-limpeza-2.jpg',alt:'Notebook Dell limpo, com o papel de parede da Click Tec na tela'},{src:'svc-limpeza-3.jpg',alt:'Teclado do notebook limpo e com luz vermelha acesa'}]},
+    'pecas':{nome:'Venda de peças',eyebrow:'Serviço',titulo:'Venda de peças',lead:'Memória, SSD, fonte, placas e outros componentes para upgrade ou conserto.',icone:I.pecas,
+      itens:['Memória e SSD','Fontes e placas','Componentes para upgrade ou conserto','Consulte a disponibilidade pelo WhatsApp'],msg:'Olá! Quero saber sobre peças.',banner:{src:'svc-pecas.jpg',alt:'Notebooks expostos na prateleira da loja Click Tec'}},
+    'redes':{nome:'Redes',eyebrow:'Serviço',titulo:'Redes',lead:'Configuração de roteadores MikroTik e de redes para casa e empresa.',icone:I.redes,
+      itens:['Configuração de roteadores MikroTik','Organização da rede para casa e empresa','Melhor aproveitamento do Wi-Fi'],msg:'Olá! Quero um orçamento de rede.',legenda:'Redes organizadas, do cabo ao rack',sub:'Instalação e organização feitas pela Click Tec',
+      fotos:[{src:'svc-redes-1.jpg',alt:'Rack de parede com cabos soltos e desorganizados, antes da organização'},{src:'svc-redes-2.jpg',alt:'Rack de parede com os equipamentos e cabos organizados'},{src:'svc-redes-3.jpg',alt:'Rack grande com patch panels, switches e cabos azuis organizados'}]}
+  };
+
+  var PRODUTOS=[
+    {nome:'Notebook gamer Acer',desc:'Vendido pela Click Tec.',preco:'Vendido',status:'vendido',foto:'prod-1.jpg'},
+    {nome:'Notebook Acer preto',desc:'Vendido pela Click Tec.',preco:'Vendido',status:'vendido',foto:'prod-2.jpg'},
+    {nome:'Notebook Acer',desc:'Vendido pela Click Tec.',preco:'Vendido',status:'vendido',foto:'prod-3.jpg'},
+    {nome:'PC gamer com ventoinhas RGB',desc:'Montado e vendido pela Click Tec.',preco:'Vendido',status:'vendido',foto:'prod-4.jpg'}
+  ];
+  var filtro='todos';
+  var ICON_PROD='<svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>';
+  function renderCatalogo(){
+    var f=document.getElementById('cat-filters'),g=document.getElementById('cat-grid');
+    var temEx=PRODUTOS.some(function(p){return p.exemplo;});
+    document.getElementById('cat-note').hidden=false;
+    var opts=[['todos','Todos'],['disponivel','Disponíveis'],['indisponivel','Vendidos e esgotados']];
+    f.innerHTML='';
+    opts.forEach(function(o){var b=document.createElement('button');b.type='button';b.textContent=o[1];b.setAttribute('aria-pressed',filtro===o[0]?'true':'false');b.addEventListener('click',function(){filtro=o[0];renderCatalogo();});f.appendChild(b);});
+    g.innerHTML='';
+    var lista=PRODUTOS.filter(function(p){ if(filtro==='disponivel')return p.status==='disponivel'; if(filtro==='indisponivel')return p.status!=='disponivel'; return true; });
+    if(!lista.length){g.innerHTML='<p class="cat-empty">Nenhum produto nesta lista agora.</p>';return;}
+    lista.forEach(function(p){
+      var off=p.status!=='disponivel';
+      var c=document.createElement('article');c.className='prod'+(off?' off':'');
+      var im=document.createElement('div');im.className='prod-img';
+      if(p.foto){var i=document.createElement('img');i.src=p.foto;i.alt=p.nome;i.loading='lazy';im.appendChild(i);}else{im.innerHTML=ICON_PROD;}
+      if(off){var r=document.createElement('span');r.className='ribbon '+p.status;r.textContent=p.status==='vendido'?'VENDIDO':'ESGOTADO';im.appendChild(r);}
+      if(p.exemplo){var t=document.createElement('span');t.className='tag-ex';t.textContent='EXEMPLO';im.appendChild(t);}
+      var b=document.createElement('div');b.className='prod-body';
+      var h=document.createElement('h3');h.textContent=p.nome;
+      var d=document.createElement('p');d.textContent=p.desc||'';
+      var pr=document.createElement('p');pr.className='prod-price';pr.textContent=p.preco||'Consulte';
+      var a=document.createElement('a');a.className='btn '+(off?'btn-ghost':'btn-wa');a.target='_blank';a.rel='noopener';
+      a.textContent=off?'Pedir um parecido':'Tenho interesse';
+      a.href=WA+encodeURIComponent(off?('Olá! Vi que '+p.nome+' já saiu. Vocês têm outro parecido?'):('Olá! Tenho interesse em: '+p.nome+'.'));
+      b.appendChild(h);b.appendChild(d);b.appendChild(pr);b.appendChild(a);
+      c.appendChild(im);c.appendChild(b);g.appendChild(c);
+    });
+  }
+  var home=document.getElementById('view-home'),view=document.getElementById('view-service');
+  var track=document.getElementById('car-track'),dots=document.getElementById('car-dots'),car=document.getElementById('svc-carousel');
+  var timer=null,idx=0,n=0;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function go(i,smooth){ if(!n)return; idx=(i+n)%n; var s=track.children[idx]; if(s) track.scrollTo({left:s.offsetLeft,behavior:(smooth===false||reduce)?'auto':'smooth'}); mark(); }
+  function mark(){ Array.prototype.forEach.call(dots.children,function(d,k){ d.setAttribute('aria-current',k===idx?'true':'false'); }); }
+  function stop(){ if(timer){clearInterval(timer);timer=null;} }
+  function play(){ stop(); if(reduce||n<2)return; timer=setInterval(function(){go(idx+1);},4500); }
+  track.addEventListener('scroll',function(){ if(!n)return; var w=track.clientWidth||1; var k=Math.round(track.scrollLeft/w); if(k!==idx&&k>=0&&k<n){idx=k;mark();} });
+  document.getElementById('car-prev').addEventListener('click',function(){go(idx-1);play();});
+  document.getElementById('car-next').addEventListener('click',function(){go(idx+1);play();});
+  car.addEventListener('pointerenter',stop); car.addEventListener('pointerleave',play);
+  car.addEventListener('focusin',stop); car.addEventListener('focusout',play);
+  track.addEventListener('touchstart',stop,{passive:true});
+  track.addEventListener('keydown',function(e){ if(e.key==='ArrowLeft'){go(idx-1);e.preventDefault();} if(e.key==='ArrowRight'){go(idx+1);e.preventDefault();} });
+  function setupCarousel(fotos,legenda,sub){
+    track.innerHTML='';dots.innerHTML='';n=0;idx=0;stop();
+    if(!fotos||!fotos.length){car.hidden=true;return;}
+    car.hidden=false;n=fotos.length;
+    fotos.forEach(function(f,k){
+      var li=document.createElement('div');li.className='car-slide';li.setAttribute('role','group');li.setAttribute('aria-label','Foto '+(k+1)+' de '+n);
+      var bg=document.createElement('div');bg.className='bg';bg.style.backgroundImage='url('+f.src+')';
+      var im=document.createElement('img');im.src=f.src;im.alt=f.alt;im.loading=k?'lazy':'eager';
+      li.appendChild(bg);li.appendChild(im);track.appendChild(li);
+      var d=document.createElement('button');d.type='button';d.setAttribute('aria-label','Ir para a foto '+(k+1));d.addEventListener('click',function(){go(k);play();});dots.appendChild(d);
+    });
+    var cap=document.createElement('div');cap.className='car-cap';cap.innerHTML='<div class="wrap"><b></b><span></span></div>';
+    cap.querySelector('b').textContent=legenda;cap.querySelector('span').textContent=sub;
+    car.querySelectorAll('.car-cap').forEach(function(x){x.remove();});car.appendChild(cap);
+    mark();play();
+  }
+  var fct=document.getElementById('fc-track'),fdots=document.getElementById('fc-dots'),fi=0,fT=null,fn=fct.children.length;
+  function fgo(i){fi=(i+fn)%fn;fct.scrollTo({left:fct.children[fi].offsetLeft,behavior:reduce?'auto':'smooth'});fmark();}
+  function fmark(){Array.prototype.forEach.call(fdots.children,function(d,k){d.setAttribute('aria-current',k===fi?'true':'false');});}
+  function fplay(){clearInterval(fT);if(!reduce&&fn>1)fT=setInterval(function(){if(!home.hidden)fgo(fi+1);},5000);}
+  function fstop(){clearInterval(fT);}
+  for(var q=0;q<fn;q++){(function(k){var d=document.createElement('button');d.type='button';d.setAttribute('aria-label','Ir para a foto '+(k+1));d.addEventListener('click',function(){fgo(k);fplay();});fdots.appendChild(d);})(q);}
+  fct.addEventListener('scroll',function(){var k=Math.round(fct.scrollLeft/(fct.clientWidth||1));if(k!==fi&&k>=0&&k<fn){fi=k;fmark();}});
+  document.getElementById('fc-prev').addEventListener('click',function(){fgo(fi-1);fplay();});
+  document.getElementById('fc-next').addEventListener('click',function(){fgo(fi+1);fplay();});
+  fct.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){fgo(fi-1);e.preventDefault();}if(e.key==='ArrowRight'){fgo(fi+1);e.preventDefault();}});
+  fct.addEventListener('pointerenter',fstop);fct.addEventListener('pointerleave',fplay);fct.addEventListener('touchstart',fstop,{passive:true});
+  fmark();fplay();
+  var sct=document.getElementById('sc-track');
+  function scStep(dir){var c=sct.querySelector('.sc-card');var w=c?c.offsetWidth+14:260;sct.scrollBy({left:dir*w,behavior:reduce?'auto':'smooth'});}
+  document.getElementById('sc-prev').addEventListener('click',function(){scStep(-1);});
+  document.getElementById('sc-next').addEventListener('click',function(){scStep(1);});
+  sct.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){scStep(-1);e.preventDefault();}if(e.key==='ArrowRight'){scStep(1);e.preventDefault();}});
+  function showService(k){
+    var d=S[k]; home.hidden=true; view.hidden=false;
+    document.getElementById('svc-ico').innerHTML=d.icone;
+    document.getElementById('svc-eyebrow').textContent=d.eyebrow;
+    document.getElementById('svc-title').textContent=d.titulo;
+    document.getElementById('svc-lead').textContent=d.lead;
+    var sc=document.getElementById('scards'),st=document.getElementById('sc-track');st.innerHTML='';
+    if(d.cards){
+      sc.classList.add('on');
+      d.cards.forEach(function(c){var a=document.createElement('article');a.className='sc-card';
+        a.innerHTML='<div class="sc-ico" aria-hidden="true">'+c.i+'</div><h3></h3><p></p><a></a>';
+        a.querySelector('h3').textContent=c.t;a.querySelector('p').textContent=c.d;
+        var l=a.querySelector('a');
+        if(c.h){l.href=c.h;l.textContent='Ver catálogo →';}else{l.href=WA+encodeURIComponent(c.m);l.target='_blank';l.rel='noopener';l.textContent='Pedir pelo WhatsApp →';}
+        st.appendChild(a);});
+      st.scrollLeft=0;
+    }else{sc.classList.remove('on');}
+    var ul=document.getElementById('svc-list');ul.innerHTML='';
+    if(!d.cards) d.itens.forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li);});
+    document.getElementById('svc-wa').href=WA+encodeURIComponent(d.msg);
+    var ch=document.getElementById('svc-chips');ch.innerHTML='';
+    Object.keys(S).forEach(function(o){ if(o===k)return; var a=document.createElement('a');a.className='chip';a.href='#'+o;a.textContent=S[o].nome;ch.appendChild(a); });
+    var bn=document.getElementById('svc-banner'); if(d.banner){document.getElementById('svc-banner-img').src=d.banner.src;document.getElementById('svc-banner-img').alt=d.banner.alt;bn.hidden=false;}else{bn.hidden=true;}
+    setupCarousel(d.fotos,d.legenda,d.sub);
+    var cat=document.getElementById('catalogo'); cat.hidden=(k!=='pecas'); if(k==='pecas'){filtro='todos';renderCatalogo();}
+    document.title=d.nome+' | Click Tec Informática';
+    window.scrollTo(0,0);
+  }
+  function showHome(id){
+    view.hidden=true; home.hidden=false; stop();
+    fi=0; fct.scrollLeft=0; fmark(); fplay();
+    document.title='Click Tec Informática';
+    var el=id&&document.getElementById(id);
+    if(el){el.scrollIntoView();} else {window.scrollTo(0,0);}
+  }
+  function route(){
+    var h=''; try{h=decodeURIComponent(location.hash.slice(1));}catch(e){}
+    if(Object.prototype.hasOwnProperty.call(S,h)) showService(h); else showHome(h);
+  }
+  window.addEventListener('hashchange',route);
+  route();
+})();
+</script>
+
+<style>
+footer{padding:28px 0 40px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+</style>
+<footer>
+  <div class="wrap">
+    <p>Click Tec Ltda · CNPJ 65.574.307/0001-41</p>
+    <p>© 2026 Click Tec. Todos os direitos reservados.</p>
+  </div>
+</footer>
+</body>
+</html>
